@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANIK SMP | MONEY STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { margin: 0; background: #080514; font-family: 'Arial Black', sans-serif; color: #fff; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .title { color: #00f2ff; font-size: 1.8rem; text-transform: uppercase; margin-bottom: 10px; }
+
+        .money-list { display: flex; flex-direction: column; gap: 20px; width: 90%; max-width: 400px; }
+        .money-card { 
+            background: linear-gradient(145deg, #1e1345, #110b26);
+            border: 2px solid #6c5ce7; padding: 20px; border-radius: 20px;
+            display: flex; flex-direction: column; gap: 10px;
+        }
+        
+        .row { display: flex; justify-content: space-between; align-items: center; }
+        .amount { font-size: 1.2rem; font-weight: 900; }
+        .price { color: #00f2ff; font-size: 1.2rem; font-weight: 900; }
+
+        .buy-btn { 
+            display: block; padding: 12px; background: #25d366; 
+            color: white; text-align: center; text-decoration: none; font-weight: bold; 
+            border-radius: 10px; transition: 0.3s; font-size: 0.9rem;
+        }
+        .buy-btn:hover { background: #128c7e; transform: scale(1.02); }
+        .back-btn { margin-top: 20px; padding: 12px 30px; background: #6c5ce7; border-radius: 12px; color: white; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="title"><i class="fas fa-coins"></i> MONEY STORE</h1>
+    </div>
+
+    <div class="money-list">
+        <!-- List Money -->
+        
+        <div class="money-card">
+            <div class="row"><span class="amount">1M Money</span><span class="price">2.000rb</span></div>
+            <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20beli%201M%20Money" class="buy-btn"><i class="fab fa-whatsapp"></i> BELI 2.000rb</a>
+        </div>
+
+        <div class="money-card">
+            <div class="row"><span class="amount">5M Money</span><span class="price">10.000rb</span></div>
+            <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20beli%205M%20Money" class="buy-btn"><i class="fab fa-whatsapp"></i> BELI 10.000rb</a>
+        </div>
+
+        <div class="money-card">
+            <div class="row"><span class="amount">10M Money</span><span class="price">20.000rb</span></div>
+            <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20beli%2010M%20Money" class="buy-btn"><i class="fab fa-whatsapp"></i> BELI 20.000rb</a>
+        </div>
+
+        <div class="money-card">
+            <div class="row"><span class="amount">25M Money</span><span class="price">50.000rb</span></div>
+            <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20beli%2025M%20Money" class="buy-btn"><i class="fab fa-whatsapp"></i> BELI 50.000rb</a>
+        </div>
+
+        <div class="money-card">
+            <div class="row"><span class="amount">60M Money (MAX)</span><span class="price">120.000rb</span></div>
+            <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20beli%2060M%20Money" class="buy-btn"><i class="fab fa-whatsapp"></i> BELI 120.000rb</a>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> KEMBALI</a>
+
+</body>
+</html>

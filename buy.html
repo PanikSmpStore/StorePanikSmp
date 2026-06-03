@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANIK SMP | PAYMENT CENTER</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { margin: 0; background: #080514; font-family: 'Arial Black', sans-serif; color: #fff; display: flex; flex-direction: column; align-items: center; padding: 20px; min-height: 100vh; }
+        
+        .header { text-align: center; margin-bottom: 40px; }
+        .title { color: #ff00ff; font-size: 1.8rem; text-transform: uppercase; margin-bottom: 10px; }
+        .subtitle { color: #a29bfe; font-size: 0.9rem; }
+
+        .payment-container { display: flex; flex-direction: column; gap: 20px; width: 90%; max-width: 400px; }
+
+        .payment-btn { 
+            display: flex; align-items: center; justify-content: center; gap: 15px;
+            padding: 20px; border-radius: 20px; text-decoration: none; font-weight: bold;
+            transition: 0.4s; border: 2px solid #6c5ce7; color: white;
+            background: linear-gradient(90deg, #1e1345, #110b26);
+        }
+        
+        /* Tombol Owner */
+        .owner-btn { background: #25d366; border-color: #25d366; }
+        .owner-btn:hover { background: #128c7e; box-shadow: 0 0 20px #25d366; transform: scale(1.03); }
+
+        /* Tombol Developer */
+        .dev-btn { background: #6c5ce7; border-color: #00f2ff; }
+        .dev-btn:hover { background: #4a38a3; box-shadow: 0 0 20px #00f2ff; transform: scale(1.03); }
+
+        .back-btn { margin-top: 40px; padding: 12px 30px; background: #3d2c8d; border-radius: 12px; color: white; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="title"><i class="fas fa-shopping-cart"></i> PAYMENT CENTER</h1>
+        <p class="subtitle">Pilih metode transaksi yang diinginkan</p>
+    </div>
+
+    <div class="payment-container">
+        <!-- WA Owner -->
+        <a href="https://wa.me/6283846509300?text=Halo%20Admin,%20saya%20ingin%20melakukan%20pembayaran" class="payment-btn owner-btn" target="_blank">
+            <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i>
+            <span>Contact OWNER</span>
+        </a>
+
+        <!-- WA Developer -->
+        <a href="https://wa.me/6282326537783?text=Halo%20Developer,%20saya%20membutuhkan%20bantuan%20terkait%20website" class="payment-btn dev-btn" target="_blank">
+            <i class="fas fa-code" style="font-size: 1.5rem;"></i>
+            <span>Contact DEVELOPER</span>
+        </a>
+    </div>
+
+    <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> KEMBALI</a>
+
+</body>
+</html>
